@@ -1,0 +1,22 @@
+{
+  "name": "indeed-clone-app",
+  "version": "1.0.0",
+  "description": "Full-Stack Indeed Clone with React (frontend), Express (backend), and MongoDB",
+  "main": "backend/server.js",
+  "scripts": {
+    "backend": "node backend/server.js",
+    "frontend": "npm --prefix frontend run dev",
+    "server": "npm run backend",
+    "client": "npm run frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "seed": "node backend/seed.js",
+    "build": "npm --prefix frontend run build",
+    "install-all": "npm install && npm --prefix backend install && npm --prefix frontend install"
+  },
+  "keywords": ["indeed", "job-board", "react", "express", "mongodb"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
